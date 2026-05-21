@@ -1,0 +1,58 @@
+h1,h4{
+    text-align: center;
+}
+
+.container{
+    display:flex;
+    height: 18rem;
+    width:20rem;
+    margin: 3rem auto 3rem auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.innerbox{
+    height:7rem;
+    width: 7rem;
+    border: 5px solid black;
+    border-radius: 30px;
+}
+
+#pink{
+    background-color: #d55075;
+   
+}
+
+
+#orange{
+    background-color: #fa903b;
+}
+
+#blue{
+    background-color: #7794f8;
+}
+
+#purple{
+    background-color: #58a0b9;
+}
+
+.flash{
+    background-color: white !important;
+}
+
+.userflash{
+    background-color: rgb(89, 173, 89) !important;
+}
+
+@keyframes blink{
+    0%{
+        opacity:1;
+    }
+    50%{
+        opacity:0.5;
+    }
+    100%{
+        opacity:1;
+    }
+}
