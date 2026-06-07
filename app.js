@@ -9,16 +9,27 @@ let level =0;
 let highest = 0;
 
 let h4 = document.querySelector('h4');
-
+let keypressCounter = 0;
 document.addEventListener("keypress",function(){
+if(keypressCounter == 0){
     if(started == false)
     {
         console.log("game started");
         started = true;
     }
     levelUp();
+    keypressCounter++;
+}
+
+else{
+    flashwrong();
+    h4.innerText = "you cannot press key twice\nPress any key to start again";
+    reset();
+    
+}
     
 });
+
 
 function btnflash(btn){
     btn.classList.add('flash');
@@ -84,7 +95,8 @@ function reset()
     gameseq = [];
     userseq = [];
     started = false;
-    level = 0
+    level = 0;
+    keypressCounter = 0;
 }
 
 function flashwrong(){
